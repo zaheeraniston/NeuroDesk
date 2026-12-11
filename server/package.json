@@ -1,0 +1,14 @@
+{
+  "name": "neurodesk-server",
+  "version": "1.0.0",
+  "description": "NeuroDesk WebSocket signaling and low-latency screen/control relay server by Neurex Technology",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Zaheer Abbas <Neurex Technology>",
+  "license": "PROPRIETARY",
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

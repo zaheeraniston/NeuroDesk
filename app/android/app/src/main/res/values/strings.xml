@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NeuroDesk</string>
+    <string name="accessibility_service_label">NeuroDesk Remote Control</string>
+    <string name="accessibility_service_description">Allows NeuroDesk (by Neurex Technology) to perform remote touch gestures, swipes, text input, and navigation actions ONLY during an explicitly approved remote support session.</string>
+</resources>
